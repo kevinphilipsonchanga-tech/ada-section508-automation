@@ -1,0 +1,48 @@
+{
+  "name": "ada-accessibility-framework",
+  "version": "1.0.0",
+  "description": "Comprehensive accessibility testing framework for WCAG 2.1 compliance - Superior to WAVE",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "lint": "eslint src/**/*.ts",
+    "cli": "node dist/cli.js",
+    "dev": "ts-node src/cli.ts"
+  },
+  "keywords": [
+    "accessibility",
+    "a11y",
+    "wcag",
+    "section508",
+    "testing",
+    "ada",
+    "compliance"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "cheerio": "^1.0.0-rc.12",
+    "axios-retry": "^3.8.0",
+    "color-contrast-checker": "^1.4.0",
+    "puppeteer": "^21.0.0",
+    "aria-query": "^5.3.0",
+    "cli-table3": "^0.6.3",
+    "chalk": "^5.3.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/jest": "^29.5.0",
+    "typescript": "^5.3.0",
+    "ts-node": "^10.9.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.0",
+    "eslint": "^8.52.0",
+    "@typescript-eslint/eslint-plugin": "^6.7.0",
+    "@typescript-eslint/parser": "^6.7.0"
+  }
+}
